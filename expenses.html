@@ -1,0 +1,18 @@
+
+{% extends "base.html" %}
+{% block content %}
+<div class="card slide">
+<h2><i class="fa fa-money-bill"></i> Expenses</h2>
+<form method="post">
+<input name="title" placeholder="Title">
+<input name="amount" placeholder="Amount">
+<input name="category" placeholder="Category">
+<button>Add</button>
+</form>
+<table>
+{% for e in expenses %}
+<tr><td>{{e[1]}}</td><td>{{e[2]}}</td><td>{{e[3]}}</td></tr>
+{% endfor %}
+</table>
+</div>
+{% endblock %}
